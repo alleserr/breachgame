@@ -1,0 +1,57 @@
+.game-status-panel {
+  display: grid;
+  gap: 1rem;
+}
+
+.game-status-panel__status,
+.game-status-panel__attempts,
+.game-status-panel__password {
+  margin: 0;
+}
+
+.game-status-panel__status {
+  color: var(--text-strong);
+  font-weight: 800;
+}
+
+.game-status-panel--won .game-status-panel__status {
+  color: var(--amber-strong);
+  text-shadow: 0 0 14px rgba(255, 198, 109, 0.45);
+}
+
+.game-status-panel--lost .game-status-panel__status,
+.game-status-panel__password {
+  color: var(--danger);
+  text-shadow: 0 0 12px rgba(255, 121, 111, 0.34);
+}
+
+.game-status-panel__attempts {
+  color: var(--muted);
+}
+
+.game-status-panel__stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.game-status-panel__stats div {
+  min-height: 4rem;
+  padding: 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: rgba(156, 255, 183, 0.04);
+}
+
+.game-status-panel__stats dt {
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.game-status-panel__stats dd {
+  margin: 0.15rem 0 0;
+  color: var(--text-strong);
+  font-size: 1.35rem;
+  font-weight: 800;
+}

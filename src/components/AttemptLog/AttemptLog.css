@@ -1,0 +1,42 @@
+.attempt-log {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.attempt-log h2 {
+  margin: 0;
+  color: var(--cyan);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.attempt-log__empty {
+  margin: 0;
+  color: var(--muted);
+}
+
+.attempt-log__list {
+  display: grid;
+  gap: 0.6rem;
+  max-height: 15rem;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  list-style: none;
+}
+
+.attempt-log__item {
+  padding: 0.65rem;
+  border-left: 2px solid rgba(156, 255, 183, 0.25);
+  color: var(--text);
+  background: rgba(156, 255, 183, 0.04);
+}
+
+.attempt-log__item.is-latest {
+  border-left-color: var(--amber);
+  background: rgba(255, 198, 109, 0.08);
+}
+
+.attempt-log__item p {
+  margin: 0;
+}

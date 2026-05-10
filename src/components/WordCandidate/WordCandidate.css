@@ -1,0 +1,39 @@
+.word-candidate {
+  min-width: 6ch;
+  padding: 0 0.25rem;
+  border: 1px solid rgba(255, 198, 109, 0.38);
+  border-radius: 4px;
+  color: var(--amber-strong);
+  background: rgba(255, 198, 109, 0.08);
+  box-shadow: inset 0 0 10px rgba(255, 198, 109, 0.08);
+  text-align: center;
+  text-shadow: 0 0 10px rgba(255, 198, 109, 0.5);
+  transition:
+    background 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease,
+    transform 160ms ease;
+}
+
+.word-candidate:hover:not(:disabled),
+.word-candidate:focus-visible:not(:disabled) {
+  border-color: var(--amber-strong);
+  color: #161008;
+  background: var(--amber);
+  outline: none;
+  transform: translateY(-1px);
+  text-shadow: none;
+}
+
+.word-candidate:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+.word-candidate:disabled {
+  border-color: rgba(96, 155, 114, 0.26);
+  color: var(--muted);
+  background: rgba(96, 155, 114, 0.06);
+  text-decoration: line-through;
+  text-shadow: none;
+}
